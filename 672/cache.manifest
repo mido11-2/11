@@ -2,8 +2,6 @@ CACHE MANIFEST
 
 CACHE: 
 ../style.css
-../bg-shop.jpg
-../waves.svg
 frontend.js
 goldhen_2.4b18.14.bin
 index.html
