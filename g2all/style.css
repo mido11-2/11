@@ -14,7 +14,7 @@ body {
     padding: 0;
     overflow: hidden;
     background-color: #080809;
-    background-image: url("../img.jpg");
+    background-image: url("bg.jpg");
     background-position: center center;
     background-repeat: no-repeat;
     background-size: cover;
