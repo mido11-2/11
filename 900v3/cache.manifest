@@ -1,6 +1,7 @@
 CACHE MANIFEST 
 
 CACHE: 
+../img.jpg
 ../style.css
 app2usb.bin
 backup.bin
@@ -25,7 +26,7 @@ fan-threshold75.bin
 frontend.js
 ftp.bin
 goldhen_2.3.bin
-goldhen_2.4b18.14.bin
+goldhen_2.4b19.3.bin
 history-blocker.bin
 index.html
 int64.js
