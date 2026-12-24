@@ -461,3 +461,61 @@ hr {
         letter-spacing: 1px;
     }
 }
+
+/* ===== Cached host pages: shop photo behind the branding =====
+   Cached pages load this stylesheet only. The photo is the small
+   720px copy (bg-shop-small.jpg) so the appcache stays light, and the
+   brand gradient underneath is the fallback if the image is missing. */
+
+html.host body {
+    background-image:
+        linear-gradient(
+            180deg,
+            rgba(5, 6, 13, 0.90) 0%,
+            rgba(5, 6, 13, 0.66) 40%,
+            rgba(5, 6, 13, 0.90) 100%
+        ),
+        url("bg-shop-small.jpg"),
+        radial-gradient(
+            110% 80% at 50% -10%,
+            rgba(40, 96, 200, 0.55) 0%,
+            rgba(7, 10, 22, 0) 60%
+        ),
+        radial-gradient(
+            80% 60% at 8% 100%,
+            rgba(110, 30, 190, 0.45) 0%,
+            rgba(7, 10, 22, 0) 70%
+        ),
+        radial-gradient(
+            80% 60% at 95% 90%,
+            rgba(20, 80, 190, 0.40) 0%,
+            rgba(7, 10, 22, 0) 70%
+        ),
+        linear-gradient(
+            180deg,
+            #0c1636 0%,
+            #080c1c 55%,
+            #05060d 100%
+        );
+    background-position:
+        center center,
+        center center,
+        center top,
+        left bottom,
+        right bottom,
+        center center;
+    background-repeat:
+        no-repeat,
+        no-repeat,
+        no-repeat,
+        no-repeat,
+        no-repeat,
+        no-repeat;
+    background-size:
+        100% 100%,
+        cover,
+        100% 100%,
+        100% 100%,
+        100% 100%,
+        100% 100%;
+}
